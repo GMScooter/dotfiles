@@ -249,3 +249,4 @@ cheatrl() {
 }
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 EDITOR=/usr/bin/micro
+export PATH="$HOME/.fzf/bin:$PATH"
