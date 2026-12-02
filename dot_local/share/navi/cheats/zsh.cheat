@@ -12,3 +12,5 @@ zsh -n ~/.zshrc
 # Runs the p10k config wizard 
 p10k configure 
 
+# test
+test
