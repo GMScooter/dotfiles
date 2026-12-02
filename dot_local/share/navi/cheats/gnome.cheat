@@ -1,0 +1,7 @@
+% Gnome
+
+# Opens gnome terminal's preferences window 
+gnome-terminal --preferences 
+
+#  Displays gnome's version
+gnome-terminal --version 

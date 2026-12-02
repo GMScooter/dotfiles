@@ -1,0 +1,4 @@
+% Permissions
+
+# changes the permissions to all sub folders
+chmod -R 777 <path>

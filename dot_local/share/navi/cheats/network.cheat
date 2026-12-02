@@ -1,0 +1,40 @@
+% network
+
+# Display interface
+ip link show
+
+# show interface
+ip a
+
+# Bring an interface up
+sudo ip link set <interface> up 
+
+# Bring an interface up
+ifconfig <interface> up 
+
+# Restarting the DHCP client 
+dhclient <interface>
+
+# See which process is using each interface 
+sudo lsof -i
+
+# Ping using specific interface
+Ping -I <interface> <address>
+
+# Restart nework services
+sudo systemctl restart systemd-networkd
+
+# Wireless network connection details
+iwconfig
+
+# Lists all network adapters and details
+ifconfig
+
+# Local IP address 
+hostname -I
+
+# Computer's Name
+hostname
+
+# External IP address details
+curl ifconfig.co/json

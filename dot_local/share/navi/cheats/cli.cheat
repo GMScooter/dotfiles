@@ -1,0 +1,91 @@
+% CLI - Files and Folders/Directories
+
+# List files and directories present in the current working directory
+ls
+
+# Display the full path of the current directory
+pwd
+
+# Create new directory
+mkdir <directory name>
+ 
+# Forces a recursive deletion so folders and files.
+rm <path> -r -f
+
+# Change the current working directory 
+cd <path>
+
+# Delete empty directories 
+rmdir
+
+# Display file contents and combine multiple files 
+cat
+
+# Copy files or directories
+cp <source> <destination>
+
+# Move or rename files and directories
+mv <source> <destination>
+
+# Create empty files and updates file timestamps 
+touch <filename>
+
+# Display number of lines, words, and bytes in the file
+wc <filename>
+
+# Execute .appimage file
+chmod +x <filename> && ./<filename>
+
+# Search text patterns
+grep <filename>
+
+# Locate command files 
+whereis <command>
+
+% CLI - Services
+
+# Create symlink
+sudo ln -s <source> <symlink destination> 
+
+# Stop a service
+sudo systemctl stop <service> 
+
+# Start a servoce
+sudo systemctl start <service>
+
+# Enable a service
+sudo systemctl enable <service>
+
+# Disable a service
+sudo systemctl disable <service>
+
+# Display status of a service
+sudo systemctl status <service> 
+
+% CLI - Misc
+
+# Clear the terminal screen 
+clear
+
+# Display command manuals
+man <command name>
+
+# display the current user
+whoami
+
+% CLI - Packages
+
+# Update Package Lists 
+sudo apt update
+
+# Upgrade Installed Packages
+sudo apt upgrade
+
+# Update and upgrade packages
+sudo apt update && apt upgrade -y
+
+% sudo
+
+# Re-run the previous command with sudo
+sudo !!
+

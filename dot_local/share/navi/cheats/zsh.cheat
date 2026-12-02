@@ -1,0 +1,14 @@
+% zsh
+
+# Lists plugins installed for zsh
+grep -A15 '^plugins=' ~/.zshrc 
+
+# Reloads zsh
+source ~/.zshrc
+
+# Checks syntax of .zshrc
+zsh -n ~/.zshrc
+
+# Runs the p10k config wizard 
+p10k configure 
+

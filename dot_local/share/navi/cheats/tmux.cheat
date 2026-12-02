@@ -1,0 +1,39 @@
+% TMUX - Keybinds
+
+# Reloads tmux
+Ctrl + b  →  r 
+
+# Lists tmux plugins installed and reloads tmux 
+ctrl + b → shift + I 
+
+# Enter Copy mode 
+Ctrl + b  →  [ 
+
+# PREFIX 
+Ctrl + b = C-b
+
+# Inscreen tmux prompt 
+Ctrl + b  → + :  
+
+# Tiling 
+Ctrl + b  → % or "
+
+# Move between tiles
+Ctrl + b  → {arrows}
+
+# Zoom in on current pane 
+Ctrl + b  → z
+
+# Create new pane
+Ctrl + b  → c 
+
+# Close pane 
+Ctrl + b  → x 
+
+% TMUX - Commands
+
+# Re-reads the .tmux.conf file. 
+tmux source-file ~/.tmux.conf
+
+# Reloads tmux
+tmux source ~/.tmux.conf  

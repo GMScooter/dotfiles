@@ -1,0 +1,55 @@
+% INXI
+
+# Audio
+inxi -A
+
+# Battery
+inxi -B
+
+# CPU
+inxi -C
+
+# Disk
+inxi -D
+
+# Bluetooth
+inxi -E
+
+# Full Report
+inxi -F
+
+# Graphics
+inxi -G
+
+# IP, Adapter, Interfaces
+inxi -i
+
+# USB devices & Ports
+inxi -J
+
+# Memory
+inxi -m
+
+# Machine
+inxi -M
+
+# Network
+inxi -n
+
+# Partition
+inxi -P
+
+# Sensors
+inxi -s
+
+# System
+inxi -S
+
+# Top 10 Processes
+inxi -t cm10
+
+# Verbosity
+inxi -v <level1-8>
+
+# Weather
+inxi -w <location>

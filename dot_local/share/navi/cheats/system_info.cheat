@@ -1,0 +1,34 @@
+% System Information
+
+# Disk space usage
+df
+
+# Display running processes 
+ps
+
+# Lists current desktop in use
+echo $XDG_CURRENT_DESKTOP
+
+# Lists current display protocol in use
+echo $XDG_SESSION_TYPE
+
+# Lists current terminal in use
+echo $TERM
+
+# Lists terminal name
+ps aux | grep -E 'gnome-terminal|mate-terminal|xfce4-terminal|kitty|ghostty|alacritty|wezterm|konsole' | grep -v grep
+
+# Displays current compositor being used
+wmctrl -m 
+
+# Displays current cinnamon version
+cinnamon --version
+
+# List drives by ID
+find /dev/disk/by-id/ -type l|xargs -I{} ls -l {}|grep -v -E '[0-9]$' |sort -k11|cut -d' ' -f9,10,11,12
+
+# List current active services
+systemctl --type=service --state=running list-units
+
+# List disk by-id with lsblk
+lsblk -o +MODEL,SERIAL,WWN &&  ls -l /dev/disk/by-id/  
