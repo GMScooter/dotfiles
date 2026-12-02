@@ -1,22 +1,22 @@
 % Shares, Mounting
 
-File that contains the share details for it to be persistent.
+# File that contains the share details for it to be persistent.
 sudo micro /etc/fstab
 
-Intall CIFS utilities or confirm they are installed.
+# Intall CIFS utilities or confirm they are installed.
 sudo apt install cifs-utils
 
-Reload systemd since I am using x-system.automount
+# Reload systemd since I am using x-system.automount
 sudo systemctl daemon-reload
 
-Finds and confirms a mount exists.
+# Finds and confirms a mount exists.
 findmnt /mnt/<mountname>
 
-Executes the mount line in fstab to manually create the mount.
+# Executes the mount line in fstab to manually create the mount.
 sudo mount -v /mnt/<mountname>
 
-Unmounts an existing mount.
+# Unmounts an existing mount.
 sudo umount /mnt/<mountname>
 
-Confirm a systemd automount.
+# Confirm a systemd automount.
 systemctl status mnt-<mountname>.automount
