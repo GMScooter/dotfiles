@@ -1,4 +1,4 @@
-% Shares, Mounting
+% Shares and Mounts
 
 # File that contains the share details for it to be persistent.
 sudo micro /etc/fstab
