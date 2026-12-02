@@ -1,0 +1,26 @@
+% Chezmoi
+
+# Add a file to chezmoi
+chezmoi add <filename>
+
+# Apply any changes made to dot files
+chezmoi -v apply
+
+# Edit a file so it is auto-updated to the chezmoi folder
+chezmoi edit <filename>
+
+# Apply the changes whenever you save the file
+chezmoi edit --watch <filename>
+
+# Apply the changes when you quit your editor
+chezmoi edit --apply <filename>
+
+# Shortcut to the chezmoi dot file folder
+chezmoi cd
+
+# Display unmanaged files
+chezmoi unmanaged
+
+# Display managed files
+chezmoi managed
+
