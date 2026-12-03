@@ -1,3 +1,8 @@
+% Apps - ncdu
+
+# File / Directory sizes
+ncdu <Path>
+
 % Apps - eza
 
 # List Files 
