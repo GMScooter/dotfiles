@@ -1,5 +1,8 @@
 % TMUX - Keybinds
 
+# Navi
+Ctrl + b → Ctrl + g
+
 # Reloads tmux
 Ctrl + b  →  r 
 
