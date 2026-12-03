@@ -1,25 +1,31 @@
-% Apps
+% Apps - eza
 
-# List Files (eza)
+# List Files 
 e
 
-# Change directory (zoxide)
+% Apps - zoxide
+
+# Change directory
 z <path>
 
-# Find Files (fd-find) (simple)
+% Apps - fd-find
+
+# Find Files (simple)
 fd <Search Target>
 
-# Find Files (fd-find) (w/ tartget path)
+# Find Files (w/ tartget path)
 fd <Search_Expression> <Root_Path>
 
-# Find Files (fd-find) (w/ tartget path)
+# Find Files (w/ tartget path)
 fd <Search_Expression> <Root_Path>
 
-# Find Files (fd-find) (extentions)
+# Find Files (extentions)
 fd -e <Extension>
 
-# Find Files (fd-find) (incluce hidden)
+# Find Files (incluce hidden)
 fd -H <Search_Expression>
+
+% Apps - fzf
 
 # Fuzzy-search your command history
 Ctrl+R
@@ -30,26 +36,42 @@ Ctrl+T
 # Fuzzy-search directories and cd to the selected directory
 ALT+C
 
+% Apps - ripgrep
+
 # Search text in a file
 rg <Pattern> <Path>
+
+% Apps - micro
 
 # Text editor
 micro <Path> 
 
+% Apps - bat
+
 # Display File Contents
 bat <Path>
+
+% Apps - yazi
 
 # In-terminal file manager
 yazi
 
+% Apps - navi
+
 # Cheat Sheets
 navi
+
+% Apps - chezmoi
 
 # Dot file manager
 chezmoi
 
+% Apps - linecast
+
 # Weather
 lincast weather
 
-# System Monitor
+% Apps - btm
+
+# System Monitor - bottom
 btm
