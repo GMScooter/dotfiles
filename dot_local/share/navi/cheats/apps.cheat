@@ -32,6 +32,9 @@ fd -H <Search_Expression>
 
 % Apps - fzf
 
+# fzf + Uberzugg++ file explorer w/ previews
+fzfub <path>
+
 # Fuzzy-search your command history
 Ctrl+R
 
