@@ -1,0 +1,55 @@
+% Apps
+
+# List Files (eza)
+e
+
+# Change directory (zoxide)
+z <path>
+
+# Find Files (fd-find) (simple)
+fd <Search Target>
+
+# Find Files (fd-find) (w/ tartget path)
+fd <Search_Expression> <Root_Path>
+
+# Find Files (fd-find) (w/ tartget path)
+fd <Search_Expression> <Root_Path>
+
+# Find Files (fd-find) (extentions)
+fd -e <Extension>
+
+# Find Files (fd-find) (incluce hidden)
+fd -H <Search_Expression>
+
+# Fuzzy-search your command history
+Ctrl+R
+
+# Fuzzy-search files and insert the selected path
+Ctrl+T
+
+# Fuzzy-search directories and cd to the selected directory
+ALT+C
+
+# Search text in a file
+rg <Pattern> <Path>
+
+# Text editor
+micro <Path> 
+
+# Display File Contents
+bat <Path>
+
+# In-terminal file manager
+yazi
+
+# Cheat Sheets
+navi
+
+# Dot file manager
+chezmoi
+
+# Weather
+lincast weather
+
+# System Monitor
+btm
