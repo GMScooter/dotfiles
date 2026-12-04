@@ -44,9 +44,6 @@ whereis <command>
 
 % CLI - Services
 
-# Create symlink
-sudo ln -s <source> <symlink destination> 
-
 # Stop a service
 sudo systemctl stop <service> 
 
@@ -73,6 +70,9 @@ man <command name>
 # display the current user
 whoami
 
+# Create symlink
+sudo ln -s <source> <symlink destination> 
+
 % CLI - Packages
 
 # Update Package Lists 
@@ -84,7 +84,7 @@ sudo apt upgrade
 # Update and upgrade packages
 sudo apt update && apt upgrade -y
 
-% sudo
+% CLI - sudo
 
 # Re-run the previous command with sudo
 sudo !!
