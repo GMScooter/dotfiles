@@ -28,7 +28,7 @@ cinnamon --version
 find /dev/disk/by-id/ -type l|xargs -I{} ls -l {}|grep -v -E '[0-9]$' |sort -k11|cut -d' ' -f9,10,11,12
 
 # List current active services
-systemctl --type=service --state=running list-units
+systemctl --type=service --state=running list-units --no-pager
 
 # List disk by-id with lsblk
 lsblk -o +MODEL,SERIAL,WWN &&  ls -l /dev/disk/by-id/  
